@@ -1,0 +1,31 @@
+This is a test file for the keyword search tool.
+
+It contains various programming-related terms and keywords.
+
+Here are some examples:
+- function
+- class
+- variable
+- import
+- return
+- def
+- async
+- await
+
+The tool should be able to find keywords like:
+- Python
+- JavaScript
+- TypeScript
+- FastMCP
+- MCP server
+
+Multiple occurrences of the same word are also possible.
+For instance, the word "function" appears multiple times in this file.
+
+This is useful for testing the search functionality with:
+- Line numbers
+- Multiple matches
+- Case-insensitive search
+
+End of test file.
+
